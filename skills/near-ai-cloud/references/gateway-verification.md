@@ -7,8 +7,6 @@ Verify that the NEAR AI Cloud API gateway runs inside a genuine TEE. Two steps:
 
 Source: https://docs.near.ai/cloud/verification/cloud-api/gateway-attestation
 
-> **Direct completions — no gateway verification needed.** Requests to a model's direct completions endpoint (e.g. `https://glm-5-3-flash.completions.near.ai`) skip the gateway entirely; only [Model Verification](model-verification.md) is required.
-
 > Working implementation: [NEAR AI Cloud Verifier](https://github.com/nearai/nearai-cloud-verifier)
 
 ---

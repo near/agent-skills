@@ -138,7 +138,7 @@ Decrypt matches the same shape — parse `[eph 32][nonce 24][ct+tag]`, ECDH with
 | `X-Signing-Algo` | `ed25519` |
 | `X-Client-Pub-Key` | Your Ed25519 public key, hex (32 bytes / 64 hex chars) |
 | `X-Encryption-Version` | `2` |
-| `X-Model-Pub-Key` | Model's Ed25519 public key from attestation (**required via gateway**; not needed on direct completions) |
+| `X-Model-Pub-Key` | Model's Ed25519 public key from attestation (**required**) |
 | `X-Encrypt-All-Fields` | Optional; `true` extends encryption to tool-calling fields (below) |
 
 ## Important Notes

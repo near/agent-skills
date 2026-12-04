@@ -5,7 +5,6 @@ Beyond chat completions, NEAR AI Cloud serves TEE-hosted models for embeddings, 
 Source: https://docs.near.ai/cloud/guides/specialized-endpoints
 
 - Gateway responses carry an `X-Request-Id` header — opaque support/debugging value, not W3C `traceparent`. If you set your own, use a non-sensitive UUID (no secrets/PII).
-- Several models also have **direct completions** endpoints (`{slug}.completions.near.ai`) — e.g. `qwen3-embedding.completions.near.ai`, `flux2-klein.completions.near.ai` — where TLS terminates inside the model's own TEE. The direct route list also serves `/v1/tokenize`, `/v1/score`, `/v1/images/edits`.
 
 ## Embeddings
 
@@ -109,8 +108,6 @@ curl https://cloud-api.near.ai/v1/privacy/redact \
     "input": "My name is John Smith and my email is john@example.com"
   }'
 ```
-
-`/v1/privacy/classify` can also be served on a model's direct completions endpoint (`https://{slug}.completions.near.ai/v1`).
 
 ## Vision (Image Input)
 
