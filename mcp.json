@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "near-docs": {
+      "type": "streamable-http",
+      "url": "https://docs.near.org/mcp"
+    },
+    "near-intents-docs": {
+      "type": "streamable-http",
+      "url": "https://docs.near-intents.org/mcp"
+    },
+    "near-ai-docs": {
+      "type": "streamable-http",
+      "url": "https://docs.near.ai/mcp"
+    },
+    "near-ai-agent-market": {
+      "type": "streamable-http",
+      "url": "https://market.near.ai/mcp"
+    }
+  }
+}

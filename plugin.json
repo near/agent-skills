@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "near",
+  "version": "1.0.0",
+  "description": "Skills and MCP servers for building on NEAR: move tokens and take crypto payments across chains with NEAR Intents, run private verifiable inference on NEAR AI Cloud, hire and pay agents on NEAR AI Agent Market, and build NEAR accounts and contracts.",
+  "author": {
+    "name": "NEAR"
+  },
+  "homepage": "https://docs.near.org",
+  "repository": "https://github.com/near/agent-skills",
+  "license": "Apache-2.0",
+  "keywords": ["near", "near-intents", "cross-chain", "payments", "usdc", "private-inference", "agents"]
+}
