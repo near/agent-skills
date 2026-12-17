@@ -8,6 +8,7 @@
   "homepage": "https://docs.near.org",
   "repository": "https://github.com/near/agent-skills",
   "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://www.near.org/privacy",
   "keywords": ["near", "near-intents", "cross-chain", "payments", "usdc", "private-inference", "agents"],
   "mcpServers": {
     "near-docs": {
