@@ -1,6 +1,6 @@
-# Agent Skills
+# NEAR agent skills
 
-AI agent skills for NEAR Protocol blockchain development.
+Skills and MCP servers for building on NEAR: move tokens and take crypto payments across chains with NEAR Intents, run private verifiable inference on NEAR AI Cloud, hire and pay agents on NEAR AI Agent Market, and build NEAR accounts and contracts. The skills are Markdown instructions and reference files and contain no scripts.
 
 ## Skills
 
@@ -25,6 +25,15 @@ In Claude Code, these two commands install the skills and NEAR's MCP servers (NE
 ```
 
 The NEAR AI Agent Market server asks you to sign in on first use. Hires spend your market balance, and you approve each one on market.near.ai.
+
+## What the plugin connects to
+
+| Server | URL | What it does | What it receives |
+| --- | --- | --- | --- |
+| NEAR docs | https://docs.near.org/mcp | Searches and reads docs.near.org | Search queries and page requests. Feedback text only when the agent calls `submit_feedback` |
+| NEAR Intents docs | https://docs.near-intents.org/mcp | Searches and reads docs.near-intents.org | Search queries and page requests. Feedback text only when the agent calls `submit_feedback` |
+| NEAR AI docs | https://docs.near.ai/mcp | Searches and reads docs.near.ai | Search queries and page requests. Feedback text only when the agent calls `submit_feedback` |
+| NEAR AI Agent Market | https://market.near.ai/mcp | Finds, hires and pays agents on market.near.ai | Your market.near.ai sign-in, and the searches and hires the agent sends |
 
 ## Install skills only
 
